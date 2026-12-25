@@ -1,0 +1,11 @@
+# Real report output can contain real names and emails. Never commit it.
+output/
+*.csv
+!sample-output/*.csv
+
+# Your real exclusions list stays local. Only the example file is committed.
+config.json
+
+# Secrets and Mac clutter
+.env
+.DS_Store
